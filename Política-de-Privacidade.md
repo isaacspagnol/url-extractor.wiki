@@ -32,7 +32,7 @@ Implementamos medidas para proteger suas informações, mas nenhum método é 10
 
 Alterações na Política de Privacidade
 
-Esta Política de Privacidade pode ser atualizada. Notificaremos você sobre alterações significativas por [meios apropriados, como publicar um aviso no Serviço].
+Esta Política de Privacidade pode ser atualizada. Caso aconteça, notificaremos você sobre alterações significativas por notificações na extensão.
 
 Entre em contato
 
